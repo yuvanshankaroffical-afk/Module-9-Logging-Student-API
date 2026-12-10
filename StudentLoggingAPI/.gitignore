@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# IDE settings
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Runtime logs (keep the folder placeholder)
+logs/*.txt
+!logs/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
